@@ -1,0 +1,6 @@
+# Arquivos gerados por ferramentas de agentes de IA
+.agents
+.claude
+skills-lock.json
+
+package-lock.json
