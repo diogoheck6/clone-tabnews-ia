@@ -58,3 +58,7 @@ test("GET /api/v1/status conta as conexões abertas no banco", async () => {
   const after = (await getStatus()).dependencies.database.opened_connections;
   expect(after).toBe(before + 2);
 });
+
+test("GET /api/v1/status responde à requisição", async () => {
+  await fetch(statusUrl);
+});
