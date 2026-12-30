@@ -19,6 +19,7 @@ As versões exatas das dependências estão no `package.json`.
 npm run dev    # servidor de desenvolvimento
 npm run build  # build de produção
 npm run start  # servidor de produção (após o build)
+npm test       # build + testes (Vitest) contra o servidor de produção
 ```
 
 ## Convenções
